@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Investment Proposal</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+
+
+  <body>
+     <audio id="bgAudio">
+          <source src="Palagi.mp3" type="audio/mpeg">
+        
+        </audio>
+
+  </body>
+ 
+   
+
+
+  </audio>
+  
+
+
+  <style>
+    body {
+      background-image: url("0403.jpg"); 
+      height: 90vh;
+      background-size: center;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      
+    } 
+
+
+
+    /* Front Big Button */
+    #frontButton {
+      padding:25px 40px;
+      font-size: 25px;
+      border: none;
+      /*border-radius: 50px;/*
+      /*background-color: #facc02;*/
+      color: rgb(0, 0, 0);
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.2s, background 0.2s;
+      text-align: center;
+      font-family: 'Georgia';
+      
+    }
+
+    #frontButton:hover {
+      transform: scale(1.1);
+      /*background-color: #facc02;*/
+    }
+
+    #nextButton {
+      padding: 25px 40px;
+      font-size: 15px;
+      border: none;
+      border-radius: 25px;
+      /*background-color: #facc02;
+      color: rgb(0, 0, 0); */
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.2s, background 0.2s;
+      text-align: center;
+      font-family: 'Georgia';
+    }
+
+    #nextButton:hover {
+      transform: scale(1.1);
+     /*background-color: #facc02;*/
+    }
+
+    #extraButton {
+      padding: 25px 40px;
+      font-size: 15px;
+      border: none;
+      border-radius: 25px;
+      /*background-color: #facc02;
+      color: rgb(0, 0, 0); */
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.2s, background 0.2s;
+      text-align: center;
+      font-family: 'Georgia';
+    }
+
+    #extraButton:hover {
+      transform: scale(1.1);
+     /*background-color: #facc02;*/
+    }
+
+
+    /* Proposal Section */
+    #proposal {
+      display: none;
+      text-align: center;
+      max-width: 420px;
+      color: #f5d000;
+      padding: 40px;
+      background: white;
+      border-radius: 20px;
+      /*box-shadow: 0 20px 40px rgba(0,0,0,0.25); */
+    }
+
+    #proposal h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    #proposal p {
+      margin-top: 12px;
+     font-family: 'Dancing Script', cursive;
+     font-size: 45px;
+     font-weight: bolder;
+     color: #050505;
+    }
+
+       .polaroid {
+  background: white;
+  padding: 15px 15px 40px; /* extra bottom space */
+  width: 260px;
+  margin: 0 auto 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transform: rotate(-2deg); /* slight tilt */
+}
+
+
+.polaroid img {
+  width: 100%;
+  height: 260px;             /* 🔑 controls photo height */
+  object-fit: cover;         /* keeps photo natural */
+  display: block;
+}
+
+.polaroid p {
+  margin-top: 14px;
+  font-family: 'Dancing Script', cursive;
+  font-size: 45px;
+  font-weight: bolder;
+  color: #080808;
+}
+
+    .buttons {
+      margin-top: 10px;
+    }
+
+    .buttons button {
+      padding: 12px 25px;
+      font-size: 15px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.2s;
+      font-family: 'Dancing Script', cursive;
+    }
+
+    .buttons button:hover {
+      transform: scale(1.1);
+    }
+
+    .yes {
+      background: #f5d000;
+      color: rgb(0, 0, 0);
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .no {
+      background: #f5d000;
+      color: rgb(0, 0, 0);
+      font-size: 20px;
+      font-weight: bold;
+    }
+    
+    .result {
+      display: none;
+      margin-top: 25px;
+      cursor: pointer;
+    }
+
+    .result img {
+      width: 300px;
+      border-radius: 15px;
+      margin-top: 15px;
+      pointer-events: none; 
+    }
+
+ 
+
+  </style>
+</head>
+<body>
+
+  <!-- Image start -->
+  <button id="imageButton1" onclick="showImagebutton2()" style="border:7px solid rgb(214, 200, 4);">
+      <img src="click me1.jpg" alt="First Image Button" />
+  </button>
+
+  <button id="imageButton2" class="polaroid-button" onclick="showfrontbutton()" style="border:15px solid rgb(250, 250, 246); border-radius: 10px;">
+      <div class="polaroid">
+        <img src="sun2.jpg" alt="Second Image Button"> 
+        <p>Flowers for you!</p>
+     </div>
+  </button>
+    
+  
+  
+  
+  <!-- Step 1: Front Button -->
+  <button id="frontButton" onclick="shownextButton()"><b>To the most beautiful person i know. May this small gesture of mine make you smile and your heart happy. </b></button>
+  
+  <!-- nextButton-->
+  <button id="nextButton" onclick="showextraButton()"><b>Please know that even though there’s distance between us, there’s no other human being I’d rather celebrate this occasion with than you.</b></button>
+
+  <!-- afterButton-->
+  <button id="extraButton" onclick="showProposal()"><b>Walang araw na hindi kita namimiss my love. Salamat sa pagmamahal, may you continue to believe in our love, in us and in me.</b></button>
+      
+  
+  
+  <!-- Step 2: Proposal Section -->
+
+  
+  <div id="proposal" style="display:none;">
+    <div class ="polaroid">
+      <img src ="55.jpg" alt = "polaroid photo">
+      <p>Be my Valentine? </p>
+      <button class="yes" onclick="sayYes()">YES 💘</button>
+      <button class="no" onclick="sayNo()">NO 💔</button>
+    </div>
+    </div>
+
+    <div id="yesResult" class="result" onclick="restartExperience()">
+     <div class ="polaroid" style="
+        background: white;
+        padding: 12px;
+        border: 10px solid #fff;
+        border-radius: 10px;
+        box-shadow: 2px 4px 12px rgba(0,0,0,0.3);
+        text-align: center;
+      ">
+     
+      <h2>YASSS sabi na eh. Kras mo din ako! 🥰
+      <p>Thank you for making me the happiest person right now! 🎉</p>
+      <img src="44.jpg" alt="happy jpg" style="width:260px; height:200px; border-radius: 5px; margin-bottom:5px;">
+      <img src ="heart.gif" alt="happy GIF" style="width:260px; height:172px; border-radius: 5px; margin-bottom:10px;">
+
+     </div>
+    </div>
+
+    <div id="noResult" class="result" onclick="restartExperience()">
+      <div class ="polaroid" style="
+        background: white;
+        padding: 12px;
+        border: 10px solid #fff;
+        border-radius: 10px;
+        box-shadow: 2px 4px 12px rgba(0,0,0,0.3);
+        text-align: center;
+      ">
+      
+       <h2>Sure ka ba talaga diyan? 🤔</h2>
+       <p>Ang sakit ah. pero okay lang, love pa din kita. 😭 </p>
+      <img src="sad.gif" alt="Sad GIF" style="width:260px; height:200px; border-radius: 5px; margin-bottom:5px;">
+   
+      </div>
+    </div>
+  
+
+  <script>
+    const audio =document.getElementById("bgAudio");
+
+    function playFromSecond(){
+      audio.currentTime = 3;
+      audio.play()
+    
+    }
+     
+     
+      document.addEventListener("click", playFromSecond, {once: true});
+    
+
+      document.getElementById("imageButton2").style.display ="none"
+      document.getElementById("frontButton").style.display = "none";     
+      document.getElementById("nextButton").style.display = "none";
+      document.getElementById("extraButton").style.display="none";
+      document.getElementById("proposal").style.display = "none"; 
+      document.getElementById("yesResult").style.display = "none";
+      document.getElementById("noResult").style.display = "none"; 
+    
+
+    function showImagebutton2() {
+      document.getElementById("imageButton1").style.display ="none";
+      document.getElementById("imageButton2").style.display ="block";
+    
+
+    }
+
+    function showfrontbutton() {
+      document.getElementById("imageButton2").style.display ="none";
+      document.getElementById("frontButton").style.display ="block";
+      
+
+    }
+
+    function shownextButton() {
+      document.getElementById("frontButton").style.display ="none";
+      document.getElementById('nextButton').style.display = "block";
+      
+    }
+
+    function showextraButton() {
+      document.getElementById("nextButton").style.display ="none";
+      document.getElementById("extraButton").style.display ="block";
+    }
+
+  
+    // Show proposal section
+    function showProposal() {
+      document.getElementById('extraButton').style.display="none";
+      document.getElementById('proposal').style.display = 'block';
+    }
+
+    
+    // YES button
+    function sayYes() {
+      document.getElementById('proposal').style.display= 'none' ;
+      document.getElementById("yesResult").style.display = 'block';
+      document.getElementById("noResult").style.display = 'none';
+
+     
+    }
+
+    // NO button
+    function sayNo() {
+      document.getElementById('proposal').style.display= 'none' ;
+      document.getElementById("noResult").style.display = "block";
+      document.getElementById("yesResult").style.display = "none";
+
+    }
+
+    function restartExperience() {
+  // hide results
+      document.getElementById("yesResult").style.display = "none";
+      document.getElementById("noResult").style.display = "none";
+       
+      document.getElementById("imageButton2").style.display ="none"
+      document.getElementById("frontButton").style.display = "none";     
+      document.getElementById("nextButton").style.display = "none";
+      document.getElementById("extraButton").style.display = "none";
+      document.getElementById("proposal").style.display = "none"; 
+      
+      
+    
+      document.getElementById("imageButton1").style.display = "block";
+}
+   
+    
+
+    
+  
+
+    
+  </script>
+
+</body>
+</html>
